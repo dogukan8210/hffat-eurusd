@@ -1,0 +1,154 @@
+{
+ "note": "Assignment 2, Task 2 metrics recomputed from the supplied trade logs and source CSV. Run backtest_final.py to regenerate the full parameter grids and the random direction benchmark.",
+ "n_bars": 13844,
+ "n_design": 9315,
+ "n_hold": 4529,
+ "split": "2025-11-01",
+ "n_segments": 122,
+ "count_law": {
+  "exponent": -1.134,
+  "r2": 0.985
+ },
+ "os_ratio": {
+  "0.05%": 2.178,
+  "0.10%": 1.69,
+  "0.20%": 1.303,
+  "0.30%": 1.16,
+  "0.40%": 1.147,
+  "0.50%": 1.113
+ },
+ "events": {
+  "0.05%": 2296,
+  "0.10%": 1293,
+  "0.20%": 628,
+  "0.30%": 376,
+  "0.40%": 238,
+  "0.50%": 166
+ },
+ "n_specs": {
+  "A": 6,
+  "B": 9
+ },
+ "A": {
+  "design": {
+   "trades": 233,
+   "net_pips": -377.8,
+   "gross_pips": -144.8,
+   "avg_trade": -1.62,
+   "win_rate": 47.2,
+   "profit_factor": 0.882,
+   "sharpe": -1.04,
+   "max_dd": -711.8,
+   "hold_h": 7.5,
+   "ci95_mean": [
+    -5.16,
+    2.11
+   ]
+  },
+  "holdout": {
+   "trades": 75,
+   "net_pips": -230.3,
+   "gross_pips": -155.3,
+   "avg_trade": -3.07,
+   "win_rate": 41.3,
+   "profit_factor": 0.748,
+   "sharpe": -2.0,
+   "max_dd": -348.8,
+   "hold_h": 8.8,
+   "ci95_mean": [
+    -8.83,
+    2.72
+   ]
+  },
+  "exit_mix": {
+   "time cap": 0.536,
+   "stop": 0.179,
+   "target": 0.172,
+   "session close": 0.114
+  },
+  "cost_full": {
+   "0": -300.1,
+   "0.5": -454.1,
+   "1.0": -608.1,
+   "1.5": -762.1,
+   "2.0": -916.1
+  },
+  "deflated": {
+   "design": {
+    "days": 176,
+    "sharpe_ann": -1.04,
+    "expected_max_ann": 1.54,
+    "trials": 6,
+    "dsr": 0.015
+   },
+   "holdout": {
+    "days": 67,
+    "sharpe_ann": -2.0,
+    "expected_max_ann": 2.54,
+    "trials": 6,
+    "dsr": 0.01
+   }
+  }
+ },
+ "B": {
+  "design": {
+   "trades": 308,
+   "net_pips": 604.8,
+   "gross_pips": 912.8,
+   "avg_trade": 1.96,
+   "win_rate": 51.6,
+   "profit_factor": 1.175,
+   "sharpe": 0.99,
+   "max_dd": -267.9,
+   "hold_h": 7.4,
+   "ci95_mean": [
+    -1.51,
+    5.52
+   ]
+  },
+  "holdout": {
+   "trades": 151,
+   "net_pips": -227.1,
+   "gross_pips": -76.1,
+   "avg_trade": -1.5,
+   "win_rate": 48.3,
+   "profit_factor": 0.855,
+   "sharpe": -1.0,
+   "max_dd": -310.4,
+   "hold_h": 7.6,
+   "ci95_mean": [
+    -5.34,
+    2.2
+   ]
+  },
+  "exit_mix": {
+   "scheduled close": 0.765,
+   "stop": 0.181,
+   "target": 0.05,
+   "session close": 0.004
+  },
+  "cost_full": {
+   "0": 836.6,
+   "0.5": 607.1,
+   "1.0": 377.6,
+   "1.5": 148.1,
+   "2.0": -81.4
+  },
+  "deflated": {
+   "design": {
+    "days": 308,
+    "sharpe_ann": 0.99,
+    "expected_max_ann": 1.34,
+    "trials": 9,
+    "dsr": 0.343
+   },
+   "holdout": {
+    "days": 151,
+    "sharpe_ann": -1.0,
+    "expected_max_ann": 1.97,
+    "trials": 9,
+    "dsr": 0.011
+   }
+  }
+ }
+}

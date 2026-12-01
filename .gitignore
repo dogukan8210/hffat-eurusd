@@ -1,0 +1,6 @@
+# Broker data is not redistributed - see README
+EURUSD-Hour.csv
+*.xlsx
+__pycache__/
+.ipynb_checkpoints/
+.venv/
